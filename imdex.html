@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>MR TUBE - Official M R DEVELOPER</title>
+    
+    <style>
+        :root {
+            --yt-red: #ff0000;
+            --bg-white: #ffffff;
+            --text-black: #0f0f0f;
+            --royal-blue: #007bff;
+            --rainbow: linear-gradient(45deg, #ff0000, #ff7f00, #ffff00, #00ff00, #0000ff, #4b0082, #9400d3);
+        }
+
+        body {
+            margin: 0; padding: 0;
+            background-color: var(--bg-white);
+            color: var(--text-black);
+            font-family: 'Roboto', Arial, sans-serif;
+            display: flex; flex-direction: column; min-height: 100vh;
+            align-items: center;
+        }
+
+        /* --- Header --- */
+        .header-nav {
+            width: 100%;
+            position: sticky; top: 0;
+            background: var(--bg-white);
+            display: flex; align-items: center;
+            padding: 10px 5%; z-index: 1001;
+            border-bottom: 1px solid #e5e5e5;
+            justify-content: space-between;
+            height: 65px;
+            box-sizing: border-box;
+        }
+
+        .logo-area {
+            display: flex; align-items: center;
+            font-size: 24px; font-weight: 800; letter-spacing: -1px;
+            cursor: pointer;
+        }
+
+        .logo-area .pro { color: var(--text-black); }
+        .logo-area .tube {
+            background-color: var(--yt-red); color: white;
+            padding: 2px 8px; border-radius: 4px;
+            margin-left: 4px; font-size: 19px;
+        }
+
+        /* --- Update Message Section --- */
+        .update-container {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+            width: 90%;
+            max-width: 500px;
+        }
+
+        .status-icon {
+            font-size: 60px;
+            margin-bottom: 20px;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        .main-msg {
+            font-size: 24px;
+            font-weight: 800;
+            color: var(--yt-red);
+            margin-bottom: 15px;
+        }
+
+        .sub-msg {
+            font-size: 18px;
+            font-weight: 600;
+            line-height: 1.6;
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        .bot-link-card {
+            background: #f8f9fa;
+            border: 2px solid #0088cc;
+            padding: 20px;
+            border-radius: 15px;
+            width: 100%;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .bot-btn {
+            display: inline-block;
+            background: #0088cc;
+            color: white;
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 30px;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: 0.3s;
+        }
+
+        .bot-btn:hover {
+            background: #006699;
+            transform: translateY(-2px);
+        }
+
+        /* --- Footer --- */
+        .page-footer { 
+            width: 100%;
+            text-align: center; 
+            padding: 30px 0; 
+            background: #f9f9f9; 
+            border-top: 1px solid #eee; 
+            margin-top: auto; 
+        }
+        
+        .dev-link { color: var(--royal-blue); text-decoration: none; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <header class="header-nav">
+        <div class="logo-area">
+            <span class="pro">MR</span><span class="tube">TUBE</span>
+        </div>
+    </header>
+
+    <div class="update-container">
+        <div class="status-icon">⚙️</div>
+        <div class="main-msg">বোট আপডেট চলছে...</div>
+        
+        <div class="sub-msg">
+            আমাদের সিস্টেমের কাজ চলছে। সাময়িকভাবে এখানে ভিডিও দেখা যাবে না।
+        </div>
+
+        <div class="bot-link-card">
+            <div style="font-weight: bold; color: #555;">সব ভিডিও দেখতে নিচের বোটে জয়েন করুন:</div>
+            <a href="https://t.me/Bachelor_Point_Season_5_ep_bot" class="bot-btn">
+                🚀 @Bachelor_Point_Season_5_ep_bot
+            </a>
+        </div>
+    </div>
+
+    <footer class="page-footer">
+        <div style="color: #333; font-size: 14px; font-weight: 600;">Developed by: <a href="https://t.me/Mizanur_Rahman_501314" target="_blank" class="dev-link">M R DEVELOPER</a></div>
+        <div style="font-size: 11px; color: #777; margin-top: 10px;">© 2026 MR TUBE NETWORK.</div>
+    </footer>
+
+</body>
+</html>
